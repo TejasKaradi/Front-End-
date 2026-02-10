@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f9f9f9;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.cart-btn {
+    padding: 5px 10px;
+}
+
+.login-btn {
+    padding: 5px 10px;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px;
+    background: white;
+    margin: 20px;
+    border: 1px solid #ddd;
+}
+
+.shop-btn {
+    padding: 10px 20px;
+    margin-top: 15px;
+}
+
+/* Featured */
+.featured {
+    text-align: center;
+    margin: 40px;
+}
+
+.featured-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.product-card {
+    width: 225px;
+    height: 225px;
+    border: 1px solid #ccc;
+    background: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Newsletter */
+.newsletter {
+    text-align: center;
+    background: white;
+    padding: 30px;
+    margin: 20px;
+    border: 1px solid #ddd;
+}
+
+.newsletter input {
+    padding: 8px;
+}
+
+/* Products */
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 40px;
+}
+
+.product {
+    height: 225px;
+    width: 225px;
+    background: #eee;
+    border: 1px solid #ccc;
+    display: flex;
+    align-self: auto;
+    justify-content: center;
+   
+}
+
+/* About */
+.about {
+    text-align: center;
+    padding: 40px;
+    background: white;
+    margin: 20px;
+    border: 1px solid #ddd;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: white;
+    border-top: 1px solid #ddd;
+}

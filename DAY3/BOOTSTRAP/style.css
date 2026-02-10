@@ -1,0 +1,9 @@
+.MYCARD{
+    max-width: 80%;
+    max-height: 100px;
+border: 2px solid black;
+margin-top: 10px;
+display: flex;
+justify-content: space-evenly;
+
+}
